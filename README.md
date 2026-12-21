@@ -1,9 +1,6 @@
-# solar-system
-The Solar System: one star, eight planets, one family. A simple, carefully made guide to the Sun and planets.
-
 # The Solar System
 
-One Star, eight planets, one family.
+One star, eight planets, one family.
 
 A simple, carefully made guide to the Sun and planets.
 
