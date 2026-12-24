@@ -4,6 +4,8 @@ One star, eight planets, one family.
 
 A simple, carefully made guide to the Sun and planets.
 
+Status: early stages. Stylesheet and style guide are underway.
+
 ## About
 
 This is a small website with one page for the Sun and one for each of the eight planets. The aim is a clean, uniform look and facts that are accurate and credited.
@@ -14,6 +16,10 @@ This is a small website with one page for the Sun and one for each of the eight 
 - Every page shares one stylesheet, one header and one footer
 - Each page has Previous and next links
 - each planet has a short facts table
+
+## Style guide
+
+The colors, fonts and link style used on every page are shown in [style-guide.html](style-guide.html).
 
 ## Ideas for later
 
