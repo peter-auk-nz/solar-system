@@ -23,3 +23,9 @@ a {
     color: var(--link);
     text-decoration: underline;
 }
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
