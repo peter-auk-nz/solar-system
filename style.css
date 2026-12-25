@@ -29,3 +29,29 @@ main {
     margin: 0 auto;
     padding: 1rem 1.5rem;
 }
+
+.swatch {
+    width: 10rem;
+    padding: 1rem;
+    margin: 1rem 0;
+    border: 2px solid var(--accent);
+    border-radius: 8px;
+}
+
+.swatch-space {
+    background-color: var(--space);
+}
+
+.swatch-text {
+    background-color: var(--text);
+    color: var(--space);
+}
+
+.swatch-accent {
+    background-color: var(--accent);
+}
+
+.swatch-link {
+    background-color: var(--link);
+    color: var(--space);
+}
