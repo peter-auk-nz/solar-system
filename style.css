@@ -55,6 +55,7 @@ main {
 
 .swatch-accent {
     background-color: var(--accent);
+    color: #ffffff;
 }
 
 .swatch-link {
