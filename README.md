@@ -4,7 +4,7 @@ One star, eight planets, one family.
 
 A simple, carefully made guide to the Sun and planets.
 
-Status: version 1 pages are done. The home page, stylesheet, style guide, and pages for the Sun and all eight planets are live. The shared header and footer and the Previous and Next links are still to come.
+Status: version 1 pages are done. The home page, stylesheet, style guide, and pages for the Sun and all eight planets are live, with Previous and Next links and a favicon. The shared header and footer are still to come.
 
 Live site: [peter-auk-nz.github.io/solar-system](https://peter-auk-nz.github.io/solar-system/)
 
