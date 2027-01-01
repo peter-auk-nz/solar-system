@@ -36,4 +36,5 @@ The colors, fonts and link style used on every page are shown in [style-guide.ht
 
 ## Checks
 
-- Pages checked with the W3C Markup Validation Service
+- W3C validation to be re-run when the service is back (currently offline due to a security breach)
+- Lighthouse and device-toolbar checks in Edge DevTools 
