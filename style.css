@@ -24,7 +24,7 @@ a {
     text-decoration: underline;
 }
 
-main {
+header, main, footer {
     max-width: 800px;
     margin: 0 auto;
     padding: 1rem 1.5rem;
